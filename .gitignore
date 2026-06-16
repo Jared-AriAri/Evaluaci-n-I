@@ -1,0 +1,41 @@
+# 🚨 SECRETS Y VARIABLES DE ENTORNO (CRÍTICO PARA LA RÚBRICA)
+.env
+.env.*
+key.properties
+*.jks
+*.keystore
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+lib/generated_plugin_registrant.dart
+
+# Android
+**/android/app/src/debug/AndroidManifest.xml
+**/android/app/src/profile/AndroidManifest.xml
+**/android/app/debug
+**/android/app/profile
+**/android/.gradle
+
+# iOS/macOS
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Pods/
+.DS_Store
+
+# IDEs y Editores
+.idea/
+.vscode/
+*.iml
+*.swp
